@@ -8,3 +8,6 @@ A simple app where users can save recipe items or grocery list. It uses a memory
 -   **Backend**: Python + FastAPI + Uvicorn + Pydantic
 -   **CSS Framework**: TailwindCSS
 -   **Host**: Vercel/Render
+
+# What I learned
+Mainly practice using a separate backend and frontend to use the backend on other applications like the mobile app of the project, or connecting to a different frontend UI; like SwiftUI.
